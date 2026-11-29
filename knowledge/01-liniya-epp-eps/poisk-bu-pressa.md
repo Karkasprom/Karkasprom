@@ -25,6 +25,7 @@
 ## Известные объявления (не писать повторно, только проверять статус)
 | Машина | Где | Статус |
 |---|---|---|
+| Teubert TramsTec (TransTec) 170/125 PP HP, 2015, EPP, ≈21 200 ч | Хожув (PL), как K1318; machineseeker i-19283286 (17 000 € EXW + НДС) — на 29.11 снято (404); дилер MEVV-Toplica, Bunsenstr. 10, Hildesheim (23 800 €), e-mail не найден | уточнить звонком в Maszyneo / Izoblok |
 | Kurtz K1318 HP MP, 2008, EPP, 290 000 зл | maszyneo.com ID 135, Хожув (PL), тел. +48 789 477 448 | активно на 17.11, e-mail нет — пользователь звонит/пишет сам |
 | Kurtz K810, 2004, EPP/EPE | Topmachine ref. 17966 | продан/недоступен (16.11) |
 | Kurtz K810 HP-5 (2002, 2004) | resale.info / werktuigen | объявления сняты |
@@ -41,6 +42,7 @@ Topmachine, MachinePoint, Kurtz (info@kurtz.de), Erlenbach, Teubert (info@, w.te
 Переработчики EPP (20.11): JET Schaumstoff-Formteile — info@jet-verpackungen.de не работает (550), JET теперь в группе VELUX; переотправлено Dirk Brakemann, руководитель подразделения, dirk.brakemann@velux.com, Huckschlag (info@huckschlag.de), Gebr. Zirwick (info@zirwick.de), Schlaadt (info@schlaadt.de), HIRSCH Porozell (office.porozell@hirsch-gruppe.com), Wolters Europe NL/CZ (info@wolterseurope.com), Atermit TR (atermit@atermit.com), Storopack (info@storopack.com).
 Переработчики EPP (20.11, вторая партия): Ruch Novaplast (info@ruch.de), Jacob-Formschaumtechnik (info@jacob-formschaum.de), Kunststoffwerk Katzbach / grupor (info@grupor.de), Taracell CH (info@taracell.com).
 Переработчики/производители (21.11): Izoblok S.A., Хожув — около 25 % рынка EPP в Европе, возможно, продавец K1318 (info@izoblok.pl, PL); X-Pack, Бельгия (info@x-pack.be); Alessiohitech, Италия — производитель EPP-машин, спросили про б/у и цену самой маленькой новой (comm@alessiohitech.com).
+29.11: Paul Mueller GmbH (info@paulmueller.de, DE, EPP-детали), bead company GmbH (info@bead-company.de, DE, своя техника и связи в отрасли).
 28.11: Engineered Foam Products UK (sales.uk@engineeredfoamproducts.com).
 23.11: Kunststofftechnik Schedel (info@schedel-gmbh.de), Zacharioudaki (info@zacharioudaki.de), Bielefelder Hohlträgerfabrik BIHO (info@biho.eu), General Industries (info@general-industries.de); производители машин Foamatec (info@foamatec.de) и Promass IT (info@promass.com) — спросили про б/у и цену самой маленькой новой.
 Ещё не писали (e-mail не найден / сайт не открылся): SFT Австрия (формы до 1480×1280, сайт не найден), EPSA TR (на сайте нет e-mail), Omnipack CZ (сайт с защитой от ботов), PRO PLAST EPP (Очешин, PL), Skufa, Claus Pfennig, Steinbach AG, Preiter, LDG Lemahieu, EPSA (TR), Ücgen (TR), Knauf Industries, Delkeskamp, FEURER Febra.
@@ -69,3 +71,4 @@ Topmachine, MachinePoint, Kurtz (info@kurtz.de), Erlenbach, Teubert (info@, w.te
 - 2026-11-28 (вечер): по запросу пользователя — K1318 и Krebs.
   - **Maszyneo (K1318, ID 135):** это площадка-посредник (Бydgoszcz, Al. Wojska Polskiego 8, 1166 объявлений), e-mail не публикует; связь — форма с капчей (maszyneo.com/contact), телефон / WhatsApp +48 789 477 448 (wa.me/48789477448). Объявление от 18.10.2026: Kurtz K1318HP5MP, 2008, EPP, 16 т, 65 кВт, работала до недавнего времени, помощь с погрузкой. Текст на польском подготовлен — пользователь отправляет сам в WhatsApp (капчу не обходим).
   - **Krebs** — Krebs-Maschinen-Handel GmbH (Eugen Krebs), Штайнхайм/Детмольд, DE, посредник, 5 чел. В старом объявлении (TradeKey) — несколько Kurtz, в т. ч. одна PP (EPP). Официального сайта и e-mail нет (ecplaza не открывается). Объявления на русском (Flagma, «Пеноплекс»), работает на рынок СНГ, представитель Akkaya по Украине — **возможная связь с Россией, не писали, решение за пользователем**.
+- 2026-11-29 (вс): ответов за сутки нет. K1318 на maszyneo активно (+ на machineseeker было за 70 000 € — объявление снято). **Найдено: Teubert 170/125 PP HP 2015, EPP, тоже Хожув, 17–23,8 тыс. €** — объявление снято, возможно продано; видимо, Хожув (Izoblok?) распродаёт старые машины — спросить в Maszyneo про обе. Письма: Paul Mueller, bead company (DE). Список участников particle-foam-association.com почти весь уже охвачен.
