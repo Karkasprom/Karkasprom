@@ -34,6 +34,7 @@
 | Erlenbach EHV-C 1270/670, Bendorf | resale.de 170058867 | EPS-машина |
 | Erlenbach EHV-C 1485/1285, 2001 | NetBid аукцион #18292-55 | аукцион завершён |
 | Kurtz A-Line 2010 | resale.de | EPS-плиты |
+| NAN-JHIEH NJ-900QE, 2008 (предвспениватель EPS) | resale 170561855, Еленя-Гура (PL), 24 750 € | не пресс; пригодится только для линии EPO/EPS |
 | NAN-JHIEH NJ-150VM ×5 | resale.de / maszyneria.com, PL | EPS/EPE, не для EPP |
 | Fangyuan линия EPS 2018 | Клуж (RO), machineseeker.pl i-22765160 / exapro | EPS |
 | Печь Kurtz Ersa MTL для EPP, 2021 | machineseeker i-21787618, Гемерт (NL) | 100 000 € + НДС (20.11) — для линии, не пресс |
@@ -118,3 +119,4 @@ Topmachine, MachinePoint, Kurtz (info@kurtz.de), Erlenbach, Teubert (info@, w.te
 - 2026-12-22: размер камеры K 13.518 в объявлении не указан, табличка на фото не видна. Оценка по обозначению Kurtz (K810 = камера 800×1000; K1322 = 1300×2200, делала плиты 2000×1200): **K 13.518 ≈ 1350×1800 мм** (вероятно; K1318 в Хожуве ≈ 1300×1800). Подтверждение запрошено у MachinePoint.
 - 2026-12-22: поиск прямого объявления K 13.518 в Мексике (ES/EN: Mercado Libre MX, аукционы Myron Bowling / Surplus Record, Machinio) — прямых объявлений нет; Machinio 403, Mercado Libre — пусто. У MachinePoint с того же завода, похоже, ещё Kurtz K 13.517 (2000, ref. 300050956, только EPS, в работе) — не подходит для EPP.
 - 2026-12-22 (ежедневный запуск): новых ответов нет (после КП MachinePoint 21.12); ждём MachinePoint (уточнения по K 13.518), MPE (цена форм), Polipop, Boryszew.
+- 2026-12-23: Gmail — новых ответов нет. K1318 на Maszyneo активен (290 000 зл); копии K1318 и Teubert 170/125 на machineseeker — 404. Новое на resale: предвспениватель EPS NAN-JHIEH NJ-900QE (Еленя-Гура, 24 750 €) — не пресс. Письма переработчикам EPP (запрос б/у пресса): Tricor (info@tricor.de, DE), EPSA (info@epsa.com.tr, TR), Artekno (info@artekno.fi, FI). Omnipack (CZ) — сайт за бот-защитой, Steinbach AG — только форма, Kunststoffwerk Katzbach — сайт не найден.
